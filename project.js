@@ -53,3 +53,4 @@ $('#address-form').on('submit', function(e){
         alert("שגיאה בבקשה לשרת OpenStreetMap");
     });
 });
+
